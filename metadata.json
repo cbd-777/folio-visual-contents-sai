@@ -1,0 +1,6 @@
+{
+  "name": "Studio Folio — Sketchbook Portfolio",
+  "description": "A tactile 3D sketchbook portfolio featuring interactive page flips, draggable taped plates, and live typography specimens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
